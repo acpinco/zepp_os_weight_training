@@ -2,6 +2,13 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.1
+
+- Online backups: Backup and Restore (it was Export and import) in the Zepp app now has Configure Backups. Tap Enable Backups, type your email and the code we send you, then tap Backup now, or switch on Backup after each workout. The newest 10 backups are kept, each by its date and time. To restore on a new phone, or after reinstalling the app, enable backups with the same email, tap Restore a backup and pick one: the workouts come back on the phone, and on the watch the next time you open Weight Lifting on it. You can delete them all at any time. Email is used as the two-factor security to protect your workout data. We will never use your email for marketing emails or sell your information.
+- Exporting a backup file is gone; online backups take its place. Importing an old backup file from a test version still works for now, from a button at the bottom of Backup and Restore, but it will be removed. A long file that the box cuts off can now be pasted a part at a time.
+- Restore to watch has moved from the main page to Backup and Restore.
+- Text on the Weight Lifting page in the Zepp app is much larger and easier to read, with bigger headings and buttons.
+
 ## 1.0.0
 
 - The first release in the Zepp app store. Nothing else changes from 0.4.115.
