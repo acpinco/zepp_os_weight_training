@@ -2,6 +2,15 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.4
+
+- Strava: a workout done with a plan is named after the plan. A quick start workout gets the name Strava gives it, such as "Morning Weight Training".
+- Strava: the description no longer repeats the time, sets, weight moved or watch, which Strava already shows. It says what you skipped from your plan, if anything.
+- The buzzes every 30 seconds of a rest or hold are longer, so they are easier to feel.
+- Chest supported machine row is now Machine chest-supported row, and shows on Strava as that exercise instead of Machine seated row.
+- In the Zepp app's list of workouts, the number of sets is always on its own line.
+- Quick taps on the watch are no longer missed, such as on the exercise list.
+
 ## 1.0.3
 
 - The rest screen shows how many sets you have done in the workout again, at the top. The green button now says which set is next and the weight to lift, such as "Set 2 of 3 · 135 lb", where 3 is the number of sets in your plan. In a quick start it says "Set 2 · 135 lb".
