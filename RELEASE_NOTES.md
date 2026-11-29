@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.3
+
+- The rest screen shows how many sets you have done in the workout again, at the top. The green button now says which set is next and the weight to lift, such as "Set 2 of 3 · 135 lb", where 3 is the number of sets in your plan. In a quick start it says "Set 2 · 135 lb".
+
 ## 1.0.1
 
 - Online backups: Backup and Restore (it was Export and import) in the Zepp app now has Configure Backups. Tap Enable Backups, type your email and the code we send you, then tap Backup now, or switch on Backup after each workout. The newest 10 backups are kept, each by its date and time. To restore on a new phone, or after reinstalling the app, enable backups with the same email, tap Restore a backup and pick one: the workouts come back on the phone, and on the watch the next time you open Weight Lifting on it. You can delete them all at any time. Email is used as the two-factor security to protect your workout data. We will never use your email for marketing emails or sell your information.
