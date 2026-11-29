@@ -19,7 +19,7 @@ What's new in Weight Lifting, newest first. You can see which version you have i
 
 ## 0.4.114
 
-- Cancelling a subscription is easier. Support on the watch now has a second code: scan it to sign up, or, once subscribed, to manage or cancel your subscription in a tap, with nothing to sign in to. The link in your receipt email still works too.
+- Canceling a subscription is easier. Support on the watch now has a second code: scan it to sign up, or, once subscribed, to manage or cancel your subscription in a tap, with nothing to sign in to. The link in your receipt email still works too.
 - Prices now include tax, so you pay the price you see.
 - If you bought the app, your watch now checks your purchase with your phone each time it syncs, rather than about once a month.
 
@@ -87,7 +87,7 @@ What's new in Weight Lifting, newest first. You can see which version you have i
 
 ## 0.4.100
 
-- Easier to see for everyone, including people with red-green colour blindness: the highlight that shows which button the select button will press is now yellow instead of red, and the green buttons are a darker green so their white text is easier to read.
+- Easier to see for everyone, including people with red-green color blindness: the highlight that shows which button the select button will press is now yellow instead of red, and the green buttons are a darker green so their white text is easier to read.
 - On the home screen, GO is wider and History, Units and Settings are bigger, with larger text and more space between them.
 - On the Start workout screen, the lines under Quick start and Choose plan are larger and white, so they are easier to read.
 - The first time you do an exercise, the weight and reps screen starts at 20 lbs (9 kg) and 10 reps instead of blank. Reps the watch counted still come first.
@@ -134,7 +134,7 @@ What's new in Weight Lifting, newest first. You can see which version you have i
 
 - Each workout plan on the phone's Workout Plans page now has Delete beside it, just like Workout History: tap Delete, then Sure? to remove the plan. You can still delete a plan from inside it too.
 - The Workout Plans page on the phone has larger text. Making a new plan now starts with an Enter plan name button. Type the name, tap OK, and it shows with Next under it to go on to adding exercises. A plan's own page has Change plan name.
-- The exercise list on the phone (when adding to a plan, or changing a set's exercise) has larger text and colour: exercises are green buttons, muscle groups pale green.
+- The exercise list on the phone (when adding to a plan, or changing a set's exercise) has larger text and color: exercises are green buttons, muscle groups pale green.
 - Buttons on the phone that open something (Workout Plans, Workout History, each workout, each plan and each muscle group) have a large › on the right, and Workout Plans and Workout History stand out with larger names.
 - A plan's page is tidier: each exercise has its name, then one row with its sets (− and +), ↑ and ↓ to move it, and ✕ to remove it.
 
