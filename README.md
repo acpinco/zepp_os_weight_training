@@ -10,6 +10,124 @@ This repository is only for **bug reports and feature requests**. The app's sour
 
 Please search existing issues first, and add a thumbs-up to ones you care about.
 
+## Exercises
+
+The app has 84 exercises in 10 groups. Exercises marked *timed* record a time instead of reps, and ones marked *no weight* record no weight.
+
+### Chest
+
+- Barbell bench press
+- Dumbbell bench press
+- Incline barbell press
+- Incline dumbbell press
+- Dumbbell fly
+- Cable fly
+- Machine chest press
+- Push-up
+- Dip
+
+### Back
+
+- Pull-up
+- Chin-up
+- Lat pulldown
+- Straight-arm pulldown
+- Bent-over barbell row
+- Dumbbell row
+- Seated cable row
+- Machine seated row
+- Machine chest-supported row
+- T-bar row
+- Back extension
+- Dumbbell shrug
+- Standing toe touch
+
+### Shoulders
+
+- Overhead barbell press
+- Dumbbell shoulder press
+- Machine shoulder press
+- Arnold press
+- Lateral raise
+- Front raise
+- Rear delt fly
+- Face pull
+- Upright row
+
+### Biceps
+
+- Dumbbell curl
+- Barbell curl
+- Hammer curl
+- Incline dumbbell curl
+- Dumbbell drag curl
+- Preacher curl
+- Cable curl
+- Concentration curl
+
+### Triceps
+
+- Tricep pushdown
+- Overhead tricep extension
+- Lying tricep extension
+- Tricep kickback
+- Close-grip bench press
+- Bench dip
+
+### Legs
+
+- Dumbbell squat
+- Barbell squat
+- Goblet squat
+- Front squat
+- Bodyweight squat (*no weight*)
+- Bulgarian split squat
+- Dumbbell lunge
+- Leg press
+- Leg extension
+- Leg curl
+- Step-up
+- Calf raise
+
+### Glutes
+
+- Deadlift
+- Romanian deadlift
+- Dumbbell deadlift
+- Hip thrust
+- Glute bridge
+- Good morning
+
+### Core
+
+- Sit-up
+- Crunch
+- Russian twist
+- Leg raise
+- Cable crunch
+- Ab wheel rollout
+- Wood chop
+
+### Full body
+
+- Kettlebell swing
+- Kettlebell snatch
+- Turkish get-up
+- Clean and press
+- Thruster
+- Farmer's carry (*timed*)
+- Burpee (*no weight*)
+- Jumping jack (*no weight*)
+- Squat to overhead arm swing (*no weight*)
+
+### Isometric (holds)
+
+- Plank (*timed, no weight*)
+- Side plank (*timed, no weight*)
+- Wall sit (*timed, no weight*)
+- Dead hang (*timed, no weight*)
+- Glute bridge hold (*timed, no weight*)
+
 ## Privacy
 
 Don't post personal information in issues. That includes your email address, your Strava profile or activity links, health data such as heart rate, or screenshots showing your name or photo.
