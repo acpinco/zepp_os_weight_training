@@ -2,6 +2,13 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.8
+
+- 438 more exercises, taken from Strava's own list, so each one shows on Strava by name. That brings the app to 522, including two new groups: Stretching (stretches held for a time) and Warm-up.
+- To keep the lists short on the watch, each group shows its common exercises A to Z, then a blue More row (such as "More chest (27)") with the rest. Once you choose an exercise from More, it shows in the group's main list from then on.
+- Find by letter, at the top of each group, shows the letters that group's exercises start with. Pick one to see just those exercises.
+- To take an exercise out of Recent on the exercise list, hold it (or hold the up or down button with it ringed), then press Ok.
+
 ## 1.0.7
 
 - Rest Timer and Holds and Timed Sets are now one setting, Notifications. Rests now use the same voice, beeps, buzz or silence as holds. To hear the voice or beeps during a rest, set Screen on to longer than your rests; with the screen off the watch vibrates instead.
