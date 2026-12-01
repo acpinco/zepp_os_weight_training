@@ -2,6 +2,12 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.5
+
+- Timed sets: on the rest screen, press and hold the green Start button (or, with the yellow ring on Start, hold the up or down button) to pick a time, from 5 seconds to 10 minutes, then tap Done and Start. The set counts down and buzzes three times, then three more, when the time is up. The voice says "Time", or it beeps, as your Isometric (Holds) Timer setting is set. If you keep going, the time counts on below zero until you tap End set, and the set is saved with the whole time. Strava shows each set's time as before. The time stays on for that exercise until you change it, and the Start button says so, such as "Set 2 · 0:45 timed". Hold Start again to go back to reps.
+- Settings can be changed during a workout: scroll down on the rest screen to find the Settings button. Back returns to your workout. Pages that scroll now always show a scroll bar on the right edge, so you know there is more. Scrolling a page no longer presses the button your finger started on.
+- The Summary after a workout puts each exercise in its own box, with every set's time beside it. The workout page in the Zepp app shows each set's time too. Sets are written shorter, such as "25 lb × 10", so the time fits.
+
 ## 1.0.4
 
 - Strava: a workout done with a plan is named after the plan. A quick start workout gets the name Strava gives it, such as "Morning Weight Training".
