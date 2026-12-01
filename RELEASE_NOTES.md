@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.9
+
+- Now works on the Amazfit Bip Max. Update the watch to its latest software first if the app will not install.
+
 ## 1.0.8
 
 - 438 more exercises, taken from Strava's own list, so each one shows on Strava by name. That brings the app to 522, including two new groups: Stretching (stretches held for a time) and Warm-up.
