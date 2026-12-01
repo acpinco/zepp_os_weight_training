@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.10
+
+- On the Amazfit Bip Max the app now fills the whole screen, so everything is a little bigger, instead of sitting in a smaller box with a black border round it.
+
 ## 1.0.9
 
 - Now works on the Amazfit Bip Max. Update the watch to its latest software first if the app will not install.
