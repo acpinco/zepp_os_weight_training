@@ -2,6 +2,12 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.7
+
+- Rest Timer and Holds and Timed Sets are now one setting, Notifications. Rests now use the same voice, beeps, buzz or silence as holds. To hear the voice or beeps during a rest, set Screen on to longer than your rests; with the screen off the watch vibrates instead.
+- The Heart rate with screen off setting is now called Run in Background, since it is needed for both heart rate and notifications while the screen is off. The screen that asks for it when you first press GO says the same.
+- Before the first set of a workout, the rest time stays at 0:00 and makes no sound or buzz, since there is nothing to rest from yet.
+
 ## 1.0.6
 
 - Settings in the Zepp app: Units, Holds and Timed Sets, Rest Timer and Screen on can now be changed from the Weight Lifting page in the Zepp app, under Settings, with the same words as on the watch. Changes reach your watch the next time you open Weight Lifting on it. Heart rate with screen off is shown there, and is still turned on from the watch. The watch's Settings page says where to find them in the Zepp app.
