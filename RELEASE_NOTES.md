@@ -2,6 +2,11 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.6
+
+- Settings in the Zepp app: Units, Holds and Timed Sets, Rest Timer and Screen on can now be changed from the Weight Lifting page in the Zepp app, under Settings, with the same words as on the watch. Changes reach your watch the next time you open Weight Lifting on it. Heart rate with screen off is shown there, and is still turned on from the watch. The watch's Settings page says where to find them in the Zepp app.
+- The Isometric (Holds) Timer setting is now called Holds and Timed Sets, since it also sets how a timed set ends.
+
 ## 1.0.5
 
 - Timed sets: on the rest screen, press and hold the green Start button (or, with the yellow ring on Start, hold the up or down button) to pick a time, from 5 seconds to 10 minutes, then tap Done and Start. The set counts down and buzzes three times, then three more, when the time is up. The voice says "Time", or it beeps, as your Isometric (Holds) Timer setting is set. If you keep going, the time counts on below zero until you tap End set, and the set is saved with the whole time. Strava shows each set's time as before. The time stays on for that exercise until you change it, and the Start button says so, such as "Set 2 · 0:45 timed". Hold Start again to go back to reps.
