@@ -2,6 +2,11 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.15
+
+- When you turn on backups on the phone, your newest backup is restored by itself. Nothing on the phone is replaced: it only adds what is missing.
+- On the phone, the list of online backups now has space between each one, so they no longer run together.
+
 ## 1.0.14
 
 - On the phone, a muscle group now lists its common exercises first, as the watch does, with a More row at the bottom for the rest. An exercise you have done on the watch or put in a plan is listed with the common ones.
