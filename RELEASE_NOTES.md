@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.12
+
+- On the phone, the list of exercises to choose from has a Back button at the top like the other screens, and keeps it and Find by first letter there while you scroll.
+
 ## 1.0.11
 
 - Four more stretches under Stretching, for a morning mobility routine: Standing side bend, Child's pose to cobra, Knee push-up to down dog and Neck glide on all fours.
