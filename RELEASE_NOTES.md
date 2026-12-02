@@ -2,6 +2,15 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.13
+
+- Circuits: a new kind of plan for HIIT and stretching routines. Make one on the phone with New circuit: give each exercise a time, then set how many rounds and one rest between exercises. On the watch, choose it after GO and the watch takes you through it by itself: Get ready, then each exercise and each rest in turn, with the time left in large numbers.
+- The top of the screen says what is happening in words, white on black over a colored band: the exercise's name in large letters on green, REST and the next exercise on yellow, GET READY and the first exercise on half of each, PAUSED on gray. The watch counts 3, 2, 1 before each change, as your Notifications setting says, and always vibrates as each change happens: one long buzz for a rest, two for the next exercise, and three and three more at the end.
+- Press the back button to pause and again to carry on. Skip rest, Start now and End are on the screen. The screen stays on for the whole circuit so sounds can play.
+- On the phone, Workout Plans now has two boxes, Strength plans and Circuits (in blue), so they are easy to tell apart. The watch's Choose plan uses the same colors.
+- Removing an exercise from a plan on the phone now asks Sure? first, like deleting a plan.
+- Circuits go up to Strava as HIIT.
+
 ## 1.0.12
 
 - On the phone, the list of exercises to choose from has a Back button at the top like the other screens, and keeps it and Find by first letter there while you scroll.
