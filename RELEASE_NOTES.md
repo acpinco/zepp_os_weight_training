@@ -2,6 +2,13 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.14
+
+- On the phone, a muscle group now lists its common exercises first, as the watch does, with a More row at the bottom for the rest. An exercise you have done on the watch or put in a plan is listed with the common ones.
+- Search on the phone has two boxes side by side: First letter, and By word, which finds the word anywhere in an exercise's name (type "curl" to see every curl). A ✕ in the box clears that search.
+- On the phone, a muscle group now opens at the top of its list.
+- On the phone, Recent starts folded so the muscle groups show first. Tap Recent to see your recent exercises.
+
 ## 1.0.13
 
 - Circuits: a new kind of plan for HIIT and stretching routines. Make one on the phone with New circuit: give each exercise a time, then set how many rounds and one rest between exercises. On the watch, choose it after GO and the watch takes you through it by itself: Get ready, then each exercise and each rest in turn, with the time left in large numbers.
