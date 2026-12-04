@@ -2,6 +2,13 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.17
+
+- Circuits can now go to failure: pick Circuit: to failure, and each exercise's time counts up until you tap Done on the watch, then the rest starts. Good for burnout sets.
+- A plan's type can be switched on the phone: Strength, Circuit: timed, or Circuit: to failure. Switching keeps the other type's settings, so switching back brings back your sets, weights and times.
+- During a circuit, the exercise's name is much larger, on two lines when it's long, straight on the colored band: white on green, black on yellow. During a rest the band says NEXT above the coming exercise, and Get ready says so too, in smaller letters above the name. The time is a little smaller to make room.
+- On the phone, entering a circuit exercise's weight no longer resets its time to 0:30.
+
 ## 1.0.15
 
 - When you turn on backups on the phone, your newest backup is restored by itself. Nothing on the phone is replaced: it only adds what is missing.
