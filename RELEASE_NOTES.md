@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.19
+
+- Red buttons such as End, Finish and Delete it are a darker red with square corners, so they're easier to tell from the green buttons above them, including with red-green color blindness.
+
 ## 1.0.18
 
 - During a circuit, your heart rate shows beside the time: the time on the left, heart rate on the right.
