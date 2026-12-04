@@ -2,6 +2,11 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.18
+
+- During a circuit, your heart rate shows beside the time: the time on the left, heart rate on the right.
+- Settings can be opened during a circuit: scroll down past End, as on the rest screen. Opening it pauses the circuit, and coming back shows it paused until you tap Resume.
+
 ## 1.0.17
 
 - Circuits can now go to failure: pick Circuit: to failure, and each exercise's time counts up until you tap Done on the watch, then the rest starts. Good for burnout sets.
