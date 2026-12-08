@@ -2,6 +2,11 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.20
+
+- The pounds or kilograms setting has moved from the home screen into Settings, where it's now the first setting, so you choose it first when you set up the app. The buttons say Pounds (lb) and Kilograms (kg). You can still switch on the weight wheel.
+- The History, Settings and Support buttons on the home screen have larger text.
+
 ## 1.0.19
 
 - Red buttons such as End, Finish and Delete it are a darker red with square corners, so they're easier to tell from the green buttons above them, including with red-green color blindness.
