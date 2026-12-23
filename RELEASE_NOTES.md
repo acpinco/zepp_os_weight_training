@@ -2,6 +2,13 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.23
+
+- The phone page has a Support button: report a problem, request a feature, email support, sign up for, manage or cancel your subscription, or restore a purchase, without scanning a code on the watch.
+- Restore a purchase, under Support on the phone page, takes one emailed code to bring back your purchase and your newest backup, and turns on Backup after each workout. You can turn that off in Backup and Restore.
+- The phone page shows the app's version straight away, instead of only after your watch has synced.
+- Restoring a backup brings circuits back as circuits, with their rounds and rest. They were coming back as strength plans.
+
 ## 1.0.22
 
 - Strava: a plan whose name had a dot in it, such as GYM.GV, went to Strava with no title, as Strava takes the name for a web address. A plan's name can no longer have . / or \: each one is changed to _ (GYM_GV), and the phone says so when you type one. Plans you already have are changed the same way, and so are workouts done with them that haven't gone to Strava yet.
