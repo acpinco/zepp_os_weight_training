@@ -2,6 +2,10 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.22
+
+- Strava: a plan whose name had a dot in it, such as GYM.GV, went to Strava with no title, as Strava takes the name for a web address. A plan's name can no longer have . / or \: each one is changed to _ (GYM_GV), and the phone says so when you type one. Plans you already have are changed the same way, and so are workouts done with them that haven't gone to Strava yet.
+
 ## 1.0.21
 
 - On the phone's exercise graphs, Total moved in kilograms now shows the right number, the same as the workout's Total. It was showing a number about half as big.
