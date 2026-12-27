@@ -2,6 +2,11 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.24
+
+- With a workout plan, hold an exercise in the watch's exercise list to mark it done, whatever sets it has left. Hold it again to undo. No sets are logged for it; the summary lists it under Marked done.
+- Coming back to the exercise list from a muscle group puts the yellow ring on that group again. With Recent exercises in the list, it was landing one row too far down.
+
 ## 1.0.23
 
 - The phone page has a Support button: report a problem, request a feature, email support, sign up for, manage or cancel your subscription, or restore a purchase, without scanning a code on the watch.
