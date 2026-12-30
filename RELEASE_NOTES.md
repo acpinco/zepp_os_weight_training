@@ -2,6 +2,14 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.25
+
+- Supersets in strength plans: do two or more exercises back to back, then rest. On the phone, open a plan and tap Add superset, name it, choose its exercises one after another, tap Done, and choose how many sets. Leave the name blank and it is called SS 1, SS 2 and so on. You can change it later.
+- On the watch, a superset is one box in the exercise list. After each set the watch has the next exercise ready and says Go instead of the rest time. The rest time comes back after the last exercise of each round.
+- Want a rest between a superset's exercises too? Set one on the phone, in 15-second steps up to 5 minutes. The watch counts it down, buzzes, then says Go.
+- The Workout Plans page on the phone is easier to read: strength plans have a green heading and circuits a blue one, matching the plans under them.
+- Leaving a plan with no exercises now asks whether to keep editing or discard it, and empty plans no longer show on the watch.
+
 ## 1.0.24
 
 - With a workout plan, hold an exercise in the watch's exercise list to mark it done, whatever sets it has left. Hold it again to undo. No sets are logged for it; the summary lists it under Marked done.
