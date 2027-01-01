@@ -2,6 +2,14 @@
 
 What's new in Weight Lifting, newest first. You can see which version you have in the Zepp phone app's list of apps.
 
+## 1.0.26
+
+- Schedule your workout plans. On the phone, open a plan, tap the calendar icon beside its name, and choose the days and a time. Then open Weight Lifting on your watch once, so it picks up the schedule.
+- Your watch reminds you when it's time. Start goes straight into that plan, and Snooze asks for 15 minutes, 30 minutes, 1 hour or 4 hours. You don't get a reminder for a plan you've already started that day.
+- New Next workout card for your watch's shortcut cards: it shows your next scheduled plan and when it is. Tap it to start the plan.
+- The plan's name is at the top of the watch's exercise list. A circuit shows its name and a Start button first, before the countdown.
+- A plan's screen on the phone is simpler: tap the pencil beside the name to change it.
+
 ## 1.0.25
 
 - Supersets in strength plans: do two or more exercises back to back, then rest. On the phone, open a plan and tap Add superset, name it, choose its exercises one after another, tap Done, and choose how many sets. Leave the name blank and it is called SS 1, SS 2 and so on. You can change it later.
